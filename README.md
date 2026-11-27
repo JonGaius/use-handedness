@@ -4,6 +4,8 @@
 
 `use-handedness` lets visitors say which hand they use — and how much motion and how large a text they need — and makes that choice available everywhere: in React, and in plain CSS.
 
+<p align="center"><img src="docs/right-left.png" width="560" alt="The demo, right-handed then left-handed: the floating button moves to the side the thumb reaches"></p>
+
 ```tsx
 import { initPreferences, useHandedness } from 'use-handedness'
 

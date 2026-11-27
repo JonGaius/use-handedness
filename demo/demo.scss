@@ -37,13 +37,12 @@ button {
   background: #1a1a1a;
   color: #fff;
   font-size: 1.6rem;
-  transition:
-    left 0.5s cubic-bezier(0.22, 1, 0.36, 1),
-    right 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: translate 0.5s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+// slide to the other edge: viewport width minus the button and both margins
 html[data-hand='left'] .fab {
-  right: calc(100% - 5rem);
+  translate: calc(-100vw + 3.5rem + 3rem) 0;
 }
 
 html[data-motion='reduce'] * {
