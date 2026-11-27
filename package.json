@@ -1,0 +1,54 @@
+{
+  "name": "use-handedness",
+  "version": "0.1.0",
+  "description": "Left- or right-handed? Accessibility preferences (hand, motion, text size) as a React hook and plain CSS attributes.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Jonathan Gaius Kambire",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JonGaius/use-handedness.git"
+  },
+  "homepage": "https://github.com/JonGaius/use-handedness#readme",
+  "keywords": [
+    "react",
+    "hooks",
+    "accessibility",
+    "a11y",
+    "handedness",
+    "left-handed",
+    "reduced-motion"
+  ],
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sass": "^1.108.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
